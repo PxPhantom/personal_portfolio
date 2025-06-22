@@ -11,7 +11,7 @@ function HomePage() {
       <div className='greeting'>
         <h1>Hello, I'm</h1><p>Jairus</p>
       </div>
-      <span id='skill'>Frontend & Backend Developer</span>
+      <span id='skill'>--Developer--</span>
       <span id='one_line'>Connecting Vision and Logic into Reality.</span>
       <div className='button_align'>
         <button className='project_btn' onClick={Project}>View Projects</button>
