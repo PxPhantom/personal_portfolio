@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+html, body {
+  background-color: #070E2B;
+  margin: 0;
+  padding: 0;
+}
+.home_page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+.greeting {
+  display: flex;
+  flex-direction: row;
+  margin: 0vw 0vw 1vw 0vw;
+}
+.greeting h1, p {
+  margin: 0;
+}
+.greeting h1 {
+  font-size: 8vw;
+  color: #E0E0F0;
+}
+.greeting p {
+  margin: 0vw 0vw 0vw 3vw;
+  font-size: 8vw;
+  font-weight: 700;
+  color: #9290C3;
+}
+#skill {
+  margin: 0vw 0vw 1vw 0vw;
+  font-size: 3.5vw;
+  font-weight: 700;
+  color: #9290C3;
+}
+#one_line {
+  margin: 0vw 0vw 1vw 0vw;
+  font-size: 3vw;
+  color: #E0E0F0;
+}
+.button_align {
+  display: flex;
+  gap: 3vw;
+  padding: 1vw;
+}
+.project_btn {
+  padding: 1vw 2vw;
+  font-size: 2vw;
+  border: none;
+  font-weight: 700;
+  color: #E0E0F0;
+  background-color: #535C91;
+  outline: .26vw solid #535C91;
+  border-radius: .5vw;
+  transition: background-color .3s ease-in-out, outline .3s ease-in-out;
+}
+.project_btn:hover {
+  cursor: pointer;
+  background-color: #9290C3;
+  outline: .26vw solid #9290C3;
+}
+.contact_btn {
+  padding: 1vw 2.5vw;
+  font-size: 2vw;
+  font-weight: 700;
+  border: none;
+  color: #E0E0F0;
+  background-color: #070E2B;
+  outline: .26vw solid #9290C3;
+  border-radius: .5vw;
+  transition: background-color .3s ease-in-out;
+}
+.contact_btn:hover {
+  background-color: #9290C3;
+  cursor: pointer;
+}
