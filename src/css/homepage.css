@@ -56,6 +56,20 @@ html, body {
   font-weight: 700;
   color: #9290C3;
 }
+.typewriter {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5vw;
+}
+.styles-module_blinkingCursor__yugAC {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0;
+}
 #skill {
   margin: 0vw 0vw 1vw 0vw;
   font-size: 3.5vw;
