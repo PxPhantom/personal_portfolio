@@ -23,7 +23,7 @@ textarea:-webkit-autofill {
     border: 0.16vw solid #9290C3;
 }
 html, body {
-  background-color: #070E2B;
+  background-color: transparent;
   margin: 0;
   padding: 0;
   overflow: auto;

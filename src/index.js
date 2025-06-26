@@ -6,9 +6,11 @@ import HomePage from '../src/pages/homepage';
 import FeaturedProjectPage from '../src/pages/featured_project_page';
 import AboutPage from '../src/pages/about_page';
 import TechnicalSkillsPage from '../src/pages/technical_skill_page';
+import MainBackground from '../src/pages/main_background';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
+    <MainBackground />
     <HomePage />
     <FeaturedProjectPage />
     <AboutPage />
