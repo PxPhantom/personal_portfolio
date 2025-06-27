@@ -5,7 +5,7 @@ function AboutPage() {
         <div className='about_page'>
             <h1>About Me</h1>
             <div className='about_container'>
-                <img src={img.avatar}></img>
+                <img src={img.avatar} alt="avatar_logo"></img>
                 <h3>[Name]</h3>
                 <p id='hobby'>Games • Coding • Music</p>
                 <span>I enjoy music while coding or playing games. Here are some of my favorite games that inspired me.</span>

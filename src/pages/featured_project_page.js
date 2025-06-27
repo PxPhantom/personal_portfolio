@@ -49,7 +49,7 @@ function FeaturedProjectPage() {
                 {[projects[index], projects[index + 1]].map((project, i) => project ? (
                     <div key={i} className={`project_${i === 0 ? '1' : '2'}`}>
                         <div className='website_scroll'>
-                            <iframe className='website_url' src={project.iframe} allowFullScreen sandbox='allow-scripts allow-same-origin allow-forms' style={{ animationDuration: project.speed, '--scroll-distance': project.scrollHeight || '-48vw'}} />
+                            <iframe title={project.name} className='website_url' src={project.iframe} allowFullScreen sandbox='allow-scripts allow-same-origin allow-forms' style={{ animationDuration: project.speed, '--scroll-distance': project.scrollHeight || '-48vw'}} />
                         </div>
                         <div className='project_content'>
                             <h2 className='project_name'>{project.name}</h2>
