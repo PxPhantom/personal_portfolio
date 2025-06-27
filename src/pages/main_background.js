@@ -8,23 +8,33 @@ function MainBackground() {
     const symbols = ['.', '_', '|'];
     const count = 80;
 
-    for (let i = 0; i < count; i++) {
+    starContainer.current.innerHTML = '';
+
+    const createStar = () => {
       const star = document.createElement('span');
       star.className = 'star';
       star.innerText = symbols[Math.floor(Math.random() * symbols.length)];
 
-      star.style.left = `${Math.random() * 100}vw`;
-      star.style.top = `${Math.random() * 100}vh`;
-      star.style.fontSize = `${Math.random() * 6 + 8}px`;
-      star.style.animationDuration = `${Math.random() * 10 + 10}s`;
-      star.style.opacity = `${Math.random() * 0.5 + 0.3}`;
+      const rand = (min, max) => Math.random() * (max - min) + min;
 
-      starContainer.current.appendChild(star);
+      star.style.left = `${rand(0, 100)}vw`;
+      star.style.top = `${rand(0, 100)}vh`;
+      star.style.fontSize = `${rand(8, 14)}px`;
+      star.style.opacity = `${rand(0.3, 0.8)}`;
+
+      star.style.animation = `
+        fall ${rand(10, 20)}s linear ${rand(0, 5)}s infinite,
+        twinkle ${rand(1.5, 2.5)}s ease-in-out ${rand(0, 2)}s infinite
+      `;
+
+      return star;
+    };
+
+    for (let i = 0; i < count; i++) {
+      starContainer.current.appendChild(createStar());
     }
   }, []);
 
-  return (
-    <div className="star_bg" ref={starContainer}></div>
-  );
+  return <div className="star_bg" ref={starContainer} />;
 }
 export default MainBackground;

@@ -6,21 +6,43 @@
   overflow: hidden;
   z-index: -1;
 }
-
 .star {
-  position: absolute;
-  color: rgba(255, 255, 255, 0.6);
-  text-shadow: 0 0 6px rgba(255, 255, 255, 0.4);
-  animation-name: fall;
-  animation-timing-function: linear;
-  animation-iteration-count: infinite;
+    position: absolute;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.5rem;
+    text-shadow:
+        0 0 2px #ffffff,
+        0 0 4px #ffffff,
+        0 0 6px #87CEFA,
+        0 0 10px #87CEFA;
+    filter: drop-shadow(0 0 4px #ffffff);
+    animation:
+        fall linear infinite,
+        twinkle ease-in-out infinite;
+    will-change: filter, text-shadow;
 }
-
 @keyframes fall {
   0% {
     transform: translateY(-10vh);
   }
   100% {
     transform: translateY(110vh);
+  }
+}
+@keyframes twinkle {
+  0%, 100% {
+    text-shadow:
+      0 0 1px #ffffff,
+      0 0 2px #ffffff;
+    filter: drop-shadow(0 0 2px #ffffff);
+  }
+  50% {
+    text-shadow:
+      0 0 8px #ffffff,
+      0 0 16px #87CEFA,
+      0 0 32px #87CEFA,
+      0 0 48px #87CEFA,
+      0 0 64px #87CEFA;
+    filter: drop-shadow(0 0 12px #87CEFA);
   }
 }
