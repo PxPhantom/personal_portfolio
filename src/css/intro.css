@@ -14,9 +14,9 @@
     height: 100vh;
     background: transparent;
     overflow: hidden;
-    z-index: 9999;
+    z-index: 9;
     pointer-events: none;
-    letter-spacing: -2rem;
+    letter-spacing: -1.66vw;
 }
 .name-slide-up {
   display: flex;

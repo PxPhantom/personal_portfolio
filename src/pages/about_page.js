@@ -11,8 +11,8 @@ function AboutPage() {
                 <span>I enjoy music while coding or playing games. Here are some of my favorite games that inspired me.</span>
                 <hr className='line'></hr>
                 <p id='disclaimer'>[Game names are used for reference only. All rights belong to their respective owners.]</p>
-                <div class="game_list_container">
-                <ul class="games-list">
+                <div className="game_list_container">
+                <ul className="games-list">
                     <li><span>BTD 5 & 6</span></li>
                     <li><span>City Skylines</span></li>
                     <li><span>Dyson Sphere</span></li>

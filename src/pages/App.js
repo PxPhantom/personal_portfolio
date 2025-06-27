@@ -13,9 +13,13 @@ function App() {
         {showIntro && <Intro onFinish={() => setShowIntro(false)} />}
         <MainBackground />
         <HomePage />
-        <FeaturedProjectPage />
+        <div id='project'>
+            <FeaturedProjectPage />
+        </div>
         <AboutPage />
         <TechnicalSkillsPage />
+        <div id='contact'>
+        </div>
     </>
     );
 }

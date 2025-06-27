@@ -1,4 +1,15 @@
 import '../css/technical_skill_page.css';
+import * as img from '../img/images.js';
+import { FaPython } from "react-icons/fa";
+import { TbBrandCpp } from "react-icons/tb";
+import { FaFlask } from "react-icons/fa";
+import { IoLogoJavascript } from "react-icons/io";
+import { IoLogoCss3 } from "react-icons/io";
+import { FaHtml5 } from "react-icons/fa";
+import { DiPhotoshop } from "react-icons/di";
+import { SiAdobepremierepro } from "react-icons/si";
+import { FaFileExcel } from "react-icons/fa";
+import { FaFileWord } from "react-icons/fa";
 function TechnicalSkillsPage() {
     return(
         <div className='technical_skill_page'>
@@ -8,18 +19,17 @@ function TechnicalSkillsPage() {
                     <div className="skill_category">
                         <h3>Programming Languages</h3>
                         <ul>
-                            <li>Python</li>
-                            <li>JavaScript</li>
-                            <li>C++</li>
-                            <li>CSS</li>
+                            <li><FaPython /> Python</li>
+                            <li><TbBrandCpp /> C++</li>
                         </ul>
                     </div>
                     <div className="skill_category">
                         <h3>Web Development</h3>
                         <ul>
-                            <li>Flask</li>
-                            <li>JavaScript</li>
-                            <li>CSS</li>
+                            <li><FaFlask /> Flask</li>
+                            <li><IoLogoJavascript /> JavaScript</li>
+                            <li><IoLogoCss3 /> CSS</li>
+                            <li><FaHtml5 /> HTML</li>
                         </ul>
                     </div>
                 </div>
@@ -27,17 +37,19 @@ function TechnicalSkillsPage() {
                     <div className="skill_category">
                         <h3>Software & Tools</h3>
                         <ul>
-                            <li>Photoshop</li>
-                            <li>Premiere Pro</li>
-                            <li>Excel</li>
-                            <li>Word</li>
+                            <li><DiPhotoshop /> Photoshop</li>
+                            <li><SiAdobepremierepro /> Premiere Pro</li>
+                            <li><FaFileExcel /> Excel</li>
+                            <li><FaFileWord /> Word</li>
                         </ul>
                     </div>
                     <div className="skill_category">
-                        <h3>Networking</h3>
+                        <h3>Certificates</h3>
                         <ul>
-                            <li>Basic Routing & Switching</li>
-                            <li>TCP/IP Fundamentals</li>
+                            <li><iframe src={img.netacad_1}></iframe></li>
+                            <li><iframe src={img.netacad_2}></iframe></li>
+                            <li><iframe src={img.nstp_1}></iframe></li>
+                            <li><iframe src={img.nstp_2}></iframe></li>
                         </ul>
                     </div>
                 </div>
