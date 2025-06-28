@@ -44,13 +44,19 @@ function TechnicalSkillsPage() {
                         </ul>
                     </div>
                     <div className="skill_category">
-                        <h3>Certificates</h3>
-                        <ul>
-                            <li><iframe src={img.netacad_1}></iframe></li>
-                            <li><iframe src={img.netacad_2}></iframe></li>
-                            <li><iframe src={img.nstp_1}></iframe></li>
-                            <li><iframe src={img.nstp_2}></iframe></li>
-                        </ul>
+                        <div className='certificate_container'>
+                            <h3>Certificates</h3>
+                            <ul>
+                                <div className='netacad_col'>
+                                    <li><iframe src={img.netacad_1} title='Netacad Certificate'></iframe></li>
+                                    <li><iframe src={img.netacad_2} title='Netacad Certificate'></iframe></li>
+                                </div>
+                                <div className='nstp_col'>
+                                    <li><iframe src={img.nstp_1} title='NSTP Certificate'></iframe></li>
+                                    <li><iframe src={img.nstp_2} title='NSTP Certificate'></iframe></li>
+                                </div>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
